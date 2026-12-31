@@ -241,7 +241,8 @@ telemetry in Influx line protocol:
 |---|---|
 | Broker host | `169.254.149.100` (link-local, operator workstation) |
 | Port | `1883` |
-| Subscribe topic (commands) | `50cm/Telescope/SET` |
+| Subscribe topic (commands, pyobs) | `50cm/Telescope/SET`, ignored with the key on Local |
+| Subscribe topic (commands, BROTgui) | `50cm/Local/SET`, works in both key positions |
 | Publish topic (telemetry) | `50cm/Telemetry` |
 | Log topic | `50cm/Log` |
 
