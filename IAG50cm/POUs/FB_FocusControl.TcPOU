@@ -178,6 +178,28 @@ END_VAR
         </Implementation>
       </Get>
     </Property>
+    <Property Name="HomeBlock" Id="{f611ad66-e68b-47d0-9b78-9b4911255ff7}">
+      <Declaration><![CDATA[// I_Focus (BROTLib 0.34.0): always refused. The focus has an absolute encoder and no homing cam, so there is no manual homing run;
+// the calibration at start-up goes through HomeAxis and is not affected.
+PROPERTY HomeBlock : BROTLib.E_FocusHomeBlock]]></Declaration>
+      <Get Name="Get" Id="{b45114a4-fbad-4577-85e7-c3638f942865}">
+        <Declaration><![CDATA[VAR
+END_VAR
+]]></Declaration>
+        <Implementation>
+          <ST><![CDATA[HomeBlock := BROTLib.E_FocusHomeBlock.mode;]]></ST>
+        </Implementation>
+      </Get>
+    </Property>
+    <Method Name="ManualHome" Id="{47120065-0b04-4357-a34b-499d4985457f}">
+      <Declaration><![CDATA[// I_Focus (BROTLib 0.34.0): always refused, see HomeBlock.
+METHOD ManualHome : BOOL
+]]></Declaration>
+      <Implementation>
+        <ST><![CDATA[ManualHome := FALSE;
+]]></ST>
+      </Implementation>
+    </Method>
     <Method Name="HandleEvents" Id="{375f50c9-e6ea-4fcd-9fab-a26147b70ce8}">
       <Declaration><![CDATA[METHOD PRIVATE HandleEvents : BOOL
 VAR_INPUT
