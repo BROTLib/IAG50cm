@@ -55,6 +55,27 @@ END_VAR
         </Implementation>
       </Get>
     </Property>
+    <Property Name="HomeBlock" Id="{23808162-426c-4185-afb1-16abac0d28a8}">
+      <Declaration><![CDATA[// I_Focus (BROTLib 0.34.0): always refused, like FB_FocusControl
+PROPERTY HomeBlock : BROTLib.E_FocusHomeBlock]]></Declaration>
+      <Get Name="Get" Id="{98e32f58-ee61-4995-8241-f4e32cf5a93d}">
+        <Declaration><![CDATA[VAR
+END_VAR
+]]></Declaration>
+        <Implementation>
+          <ST><![CDATA[HomeBlock := BROTLib.E_FocusHomeBlock.mode;]]></ST>
+        </Implementation>
+      </Get>
+    </Property>
+    <Method Name="ManualHome" Id="{89ac2868-00b9-4399-bda5-86bd72da80ec}">
+      <Declaration><![CDATA[// I_Focus (BROTLib 0.34.0): always refused, like FB_FocusControl
+METHOD ManualHome : BOOL
+]]></Declaration>
+      <Implementation>
+        <ST><![CDATA[ManualHome := FALSE;
+]]></ST>
+      </Implementation>
+    </Method>
     <Method Name="Reset" Id="{14e9fc07-28bd-416d-89a8-915cece929c7}">
       <Declaration><![CDATA[METHOD Reset : BOOL
 ]]></Declaration>
